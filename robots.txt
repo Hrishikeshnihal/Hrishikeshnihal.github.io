@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hrishikeshnihal.me/sitemap.xml
